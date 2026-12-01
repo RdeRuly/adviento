@@ -29,7 +29,7 @@ function openDoor(day,slot){
  if(!available(day)){locked.showModal();return}
  active=slot;slot.classList.add('opening');
  const photo=panel.querySelector('img');
- photo.src=String(day).padStart(2,'0')+'.webp';
+photo.src = 'fotos/' + String(day).padStart(2, '0') + '.webp';
  photo.alt='Foto del recuerdo del día '+day;
  document.querySelector('#reason').textContent='Razón '+day;
  document.querySelector('#note').textContent=reasons[day-1];
